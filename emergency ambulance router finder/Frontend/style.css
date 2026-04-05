@@ -1,0 +1,35 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Map specific styles */
+.node-marker {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.node-marker:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.edge-line {
+    transition: stroke 0.5s ease, stroke-width 0.5s ease;
+}
+
+/* Custom scrollbar for the sidebar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
